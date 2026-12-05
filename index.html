@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yhwu dev — Tunvio and small tools</title>
+<meta name="description" content="Open-source work by yhwu dev (Anmol): Tunvio, an Android music player, and a week of small tools that work.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161233'/%3E%3Crect x='6' y='14' width='3' height='8' rx='1.5' fill='%2314D8C4'/%3E%3Crect x='11' y='10' width='3' height='16' rx='1.5' fill='%2322AEEB'/%3E%3Crect x='16' y='7' width='3' height='22' rx='1.5' fill='%235B5BF0'/%3E%3Crect x='21' y='11' width='3' height='14' rx='1.5' fill='%237B3FF2'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://github.com/dev-yhwu">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#161233"/><rect x="6" y="14" width="3" height="8" rx="1.5" fill="#14D8C4"/><rect x="11" y="10" width="3" height="16" rx="1.5" fill="#22AEEB"/><rect x="16" y="7" width="3" height="22" rx="1.5" fill="#5B5BF0"/><rect x="21" y="11" width="3" height="14" rx="1.5" fill="#7B3FF2"/></svg>
+    <span>yhwu dev</span>
+  </a>
+  <nav>
+    <a href="#tunvio">Tunvio</a>
+    <a href="#projects">Projects</a>
+    <a href="https://github.com/dev-yhwu">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker">Open source · Kathmandu</p>
+    <h1>Music, and small tools<br>that actually work.</h1>
+    <p class="lede">I&rsquo;m Anmol, building <strong>Tunvio</strong> — an Android music player — plus one
+    small working project a day. No placeholders, no fake demos: everything
+    here runs.</p>
+    <p class="cta-row">
+      <a class="btn primary" href="#tunvio">Get Tunvio</a>
+      <a class="btn" href="https://github.com/dev-yhwu">github.com/dev-yhwu</a>
+    </p>
+  </section>
+
+  <section class="featured" id="tunvio">
+    <div class="featured-text">
+      <p class="kicker">Featured · Android</p>
+      <h2>Tunvio</h2>
+      <p>A music player for Android: search, play, lyrics, downloads, EQ,
+      sleep timer, stats and radio — with a from-scratch original codebase
+      being built to replace the fork, same app, same name.</p>
+      <p class="version">Latest signed release: <strong>v1.10.0</strong> · ~32 MB APK · Android</p>
+      <p class="cta-row">
+        <a class="btn primary" href="https://github.com/dev-yhwu/tunvio/releases/download/v1.10.0/Tunvio-v1.10.0.apk">Download APK</a>
+        <a class="btn" href="https://tunviomusic.vercel.app">Website</a>
+        <a class="btn" href="https://github.com/dev-yhwu/tunvio">Source</a>
+      </p>
+      <p class="fine">GPL-3.0. Based on KatMusic by Arct Development.</p>
+    </div>
+    <div class="featured-art" aria-hidden="true">
+      <svg viewBox="0 0 200 120"><rect width="200" height="120" rx="20" fill="#161233"/><rect x="52" y="52" width="12" height="32" rx="6" fill="#14D8C4"/><rect x="72" y="36" width="12" height="64" rx="6" fill="#22AEEB"/><rect x="92" y="24" width="12" height="88" rx="6" fill="#5B5BF0"/><rect x="112" y="40" width="12" height="56" rx="6" fill="#7B3FF2"/><rect x="132" y="54" width="12" height="28" rx="6" fill="#8B2FF0"/><text x="100" y="112" text-anchor="middle" fill="#EFEDFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Tunvio</text></svg>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>One project a day</h2>
+    <p class="section-lede">29 Nov – 5 Dec 2026. Each one small, finished the same day, and working end to end.</p>
+    <div class="grid">
+
+      <article class="card">
+        <p class="date">30 Nov 2026 · Web game</p>
+        <h3>Beat Tap</h3>
+        <p>A rhythm-tap game in the browser. Four lanes, a seeded 60-second chart at 116 BPM, every tone synthesised live with WebAudio. No audio files, no build step.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/beat-tap">Source</a> · open <code>index.html</code> to play</p>
+      </article>
+
+      <article class="card">
+        <p class="date">1 Dec 2026 · Web tool</p>
+        <h3>Playlist Converter</h3>
+        <p>Converts a pasted song list between text lists, CSV and numbered tracklists. Runs fully offline, counts lines it can&rsquo;t read instead of dropping them.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/playlist-converter">Source</a> · open <code>index.html</code> to use</p>
+      </article>
+
+      <article class="card">
+        <p class="date">2 Dec 2026 · CLI</p>
+        <h3>lyrics-cli</h3>
+        <p>Timed lyrics in the terminal. List songs, print lines with timestamps, or play them back in real time. Node.js, zero dependencies.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/lyrics-cli">Source</a> · <code>node lyrics.js</code></p>
+      </article>
+
+      <article class="card">
+        <p class="date">3 Dec 2026 · Automation</p>
+        <h3>release-watcher</h3>
+        <p>Watches public GitHub repos for new releases and prints a short changelog-style summary. Python standard library only, no account or token.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/release-watcher">Source</a> · <code>python3 release-watcher.py</code></p>
+      </article>
+
+      <article class="card">
+        <p class="date">4 Dec 2026 · Web toy</p>
+        <h3>listening-stats-visualiser</h3>
+        <p>Turns a Tunvio backup file into charts — top songs, top artists, plays per day, listening hours. Runs in the browser; your file is never uploaded.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/listening-stats-visualiser">Source</a> · open <code>index.html</code> to use</p>
+      </article>
+
+      <article class="card">
+        <p class="date">5 Dec 2026 · Website</p>
+        <h3>Portfolio</h3>
+        <p>This page. One place linking Tunvio, the website, and every daily project so far, in Tunvio&rsquo;s own colours.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/portfolio">Source</a></p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="more">
+    <h2>Also running</h2>
+    <ul>
+      <li><strong>Tunvio website</strong> — <a href="https://tunviomusic.vercel.app">tunviomusic.vercel.app</a>, download page for the latest release.</li>
+      <li><strong>Tunvio backend</strong> — <a href="https://tunvio-backend.vercel.app/api/stats">tunvio-backend.vercel.app/api/stats</a>, live stats API (Supabase + Node).</li>
+      <li><strong>GitHub profile</strong> — <a href="https://github.com/dev-yhwu/dev-yhwu">dev-yhwu/dev-yhwu</a>.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Built by <a href="https://github.com/dev-yhwu">yhwu dev</a> (Anmol) · Kathmandu</p>
+  <p class="fine">Tunvio is GPL-3.0, based on KatMusic by Arct Development. Everything else here is MIT.</p>
+</footer>
+</body>
+</html>
