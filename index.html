@@ -41,9 +41,9 @@
       <p>A music player for Android: search, play, lyrics, downloads, EQ,
       sleep timer, stats and radio — with a from-scratch original codebase
       being built to replace the fork, same app, same name.</p>
-      <p class="version">Latest signed release: <strong>v1.19.0</strong> · ~22 MB APK · Android</p>
+      <p class="version">Latest signed release: <strong id="tunvio-version">v1.23.0</strong> · ~23 MB APK · Android</p>
       <p class="cta-row">
-        <a class="btn primary" href="https://github.com/dev-yhwu/tunvio/releases/download/v1.19.0/Tunvio-v1.19.0.apk">Download APK</a>
+        <a class="btn primary" id="tunvio-download" href="https://github.com/dev-yhwu/tunvio/releases/download/v1.23.0/Tunvio-v1.23.0.apk">Download APK</a>
         <a class="btn" href="https://tunviomusic.vercel.app">Website</a>
         <a class="btn" href="https://github.com/dev-yhwu/tunvio">Source</a>
       </p>
@@ -56,7 +56,7 @@
 
   <section id="projects">
     <h2>One project a day</h2>
-    <p class="section-lede">29 Nov – 11 Dec 2026. Each one small, finished the same day, and working end to end.</p>
+    <p class="section-lede">29 Nov – 13 Dec 2026. Each one small, finished the same day, and working end to end.</p>
     <div class="grid">
 
       <article class="card">
@@ -151,6 +151,13 @@
         <p class="links"><a href="https://github.com/dev-yhwu/expense-tracker">Source</a> · <code>python3 expenses.py summary</code></p>
       </article>
 
+      <article class="card">
+        <p class="date">13 Dec 2026 · Web tool</p>
+        <h3>Nepali Typing</h3>
+        <p>Type Nepali in Roman letters, the way you chat, and get Devanagari to copy anywhere. Long vowels doubled, clusters and retroflex capitals handled, fully offline.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/nepali-typing">Source</a> · open <code>index.html</code> to use</p>
+      </article>
+
     </div>
   </section>
 
@@ -168,5 +175,17 @@
   <p>Built by <a href="https://github.com/dev-yhwu">yhwu dev</a> (Anmol) · Kathmandu</p>
   <p class="fine">Tunvio is GPL-3.0, based on KatMusic by Arct Development. Everything else here is MIT.</p>
 </footer>
+<script>
+// Keep the Tunvio download on the newest release without editing this page
+// per release; the hardcoded v1.23.0 above is the offline fallback.
+fetch("https://api.github.com/repos/dev-yhwu/tunvio/releases/latest")
+  .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+  .then((release) => {
+    const apk = (release.assets || []).find((a) => a.name.endsWith(".apk"));
+    if (release.tag_name) document.getElementById("tunvio-version").textContent = release.tag_name;
+    if (apk) document.getElementById("tunvio-download").href = apk.browser_download_url;
+  })
+  .catch(() => {});
+</script>
 </body>
 </html>
