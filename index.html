@@ -56,7 +56,7 @@
 
   <section id="projects">
     <h2>One project a day</h2>
-    <p class="section-lede">29 Nov – 18 Dec 2026. Each one small, finished the same day, and working end to end.</p>
+    <p class="section-lede">29 Nov – 17 Dec 2026. Each one small, finished the same day, and working end to end.</p>
     <div class="grid">
 
       <article class="card">
@@ -187,10 +187,17 @@
       </article>
 
       <article class="card">
-        <p class="date">18 Dec 2026 · Day 21 · CLI tool</p>
+        <p class="date">18 Dec 2026 · API tool</p>
         <h3>mausam-cli</h3>
-        <p>Weather in your terminal, no API key, nothing to install — one Python file, standard library only. Place name or lat,lon, daily forecast, --json, and an offline cache.</p>
+        <p>Weather in your terminal, no API key — wraps the free Open-Meteo geocoding and forecast APIs. One Python file, stdlib only. <em>Mausam</em> is Nepali for weather.</p>
         <p class="links"><a href="https://github.com/dev-yhwu/mausam-cli">Source</a> · <code>python3 mausam.py Kathmandu</code></p>
+      </article>
+
+      <article class="card">
+        <p class="date">19 Dec 2026 · Automation</p>
+        <h3>md-link-check</h3>
+        <p>Finds broken links in Markdown files — local paths checked offline by default, web links with <code>--online</code>. Exit code 1 on breakage, so it works as a pre-commit or CI check. Python 3, stdlib only, tested.</p>
+        <p class="links"><a href="https://github.com/dev-yhwu/md-link-check">Source</a> · <code>python3 md_link_check.py docs/</code></p>
       </article>
 
     </div>
